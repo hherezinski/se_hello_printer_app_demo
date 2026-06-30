@@ -1,1 +1,2 @@
-flask
+flaskprometheus-flask-exporter
+prometheus-flask-exporter
